@@ -1,0 +1,1 @@
+El contenido de la etapa 1 del proyecto se encuentra en el repositorio de esta wiki.
